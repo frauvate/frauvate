@@ -1,19 +1,19 @@
-<!-- ═══════════════════════ ☾ THE CRYPT ☽ ═══════════════════════ -->
+═══════════════════════ ☾ THE CRYPT ☽ ═══════════════════════ 
 
 <p align="center">
-&#x20; \<img src="[https://i.pinimg.com/originals/6a/c4/b7/6ac4b7e111a4fddb55fc3b7ee8a4a111.gif](https://i.pinimg.com/originals/6a/c4/b7/6ac4b7e111a4fddb55fc3b7ee8a4a111.gif)" width="100%" alt="gothic animated header"/>
+&#x20; <img src="[https://i.pinimg.com/originals/6a/c4/b7/6ac4b7e111a4fddb55fc3b7ee8a4a111.gif](https://i.pinimg.com/originals/6a/c4/b7/6ac4b7e111a4fddb55fc3b7ee8a4a111.gif)" width="100%" alt="gothic animated header"/>
 </p>
 
 <p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Cinzel+Decorative&weight=700&size=38&duration=1&pause=99999&color=A78BC7&center=true&vCenter=true&repeat=false&width=800&height=75&lines=welcome+to+the+crypt](https://readme-typing-svg.demolab.com?font=Cinzel+Decorative\&weight=700\&size=38\&duration=1\&pause=99999\&color=A78BC7\&center=true\&vCenter=true\&repeat=false\&width=800\&height=75\&lines=welcome+to+the+crypt)" alt="welcome to the crypt"/>
+&#x20; <img src="[https://readme-typing-svg.demolab.com?font=Cinzel+Decorative&weight=700&size=38&duration=1&pause=99999&color=A78BC7&center=true&vCenter=true&repeat=false&width=800&height=75&lines=welcome+to+the+crypt](https://readme-typing-svg.demolab.com?font=Cinzel+Decorative\&weight=700\&size=38\&duration=1\&pause=99999\&color=A78BC7\&center=true\&vCenter=true\&repeat=false\&width=800\&height=75\&lines=welcome+to+the+crypt)" alt="welcome to the crypt"/>
 </p>
 
 <p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&size=23&duration=3500&pause=1000&color=D2C4E0&center=true&vCenter=true&width=750&lines=an+eternal+student+of+the+digital+dark+arts;feeding+curiosity+with+data+and+algorithms;building+things+that+live+beyond+the+screen;where+logic+meets+imagination](https://readme-typing-svg.demolab.com?font=Cormorant+Garamond\&size=23\&duration=3500\&pause=1000\&color=D2C4E0\&center=true\&vCenter=true\&width=750\&lines=an+eternal+student+of+the+digital+dark+arts;feeding+curiosity+with+data+and+algorithms;building+things+that+live+beyond+the+screen;where+logic+meets+imagination)" alt="intro"/>
+&#x20; <img src="[https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&size=23&duration=3500&pause=1000&color=D2C4E0&center=true&vCenter=true&width=750&lines=an+eternal+student+of+the+digital+dark+arts;feeding+curiosity+with+data+and+algorithms;building+things+that+live+beyond+the+screen;where+logic+meets+imagination](https://readme-typing-svg.demolab.com?font=Cormorant+Garamond\&size=23\&duration=3500\&pause=1000\&color=D2C4E0\&center=true\&vCenter=true\&width=750\&lines=an+eternal+student+of+the+digital+dark+arts;feeding+curiosity+with+data+and+algorithms;building+things+that+live+beyond+the+screen;where+logic+meets+imagination)" alt="intro"/>
 </p>
 
 <p align="center">
-&#x20; \<i>“ code is my craft. curiosity is my curse. ”\</i>
+&#x20; <i>“ code is my craft. curiosity is my curse. ”</i>
 </p>
 
 <p align="center">
@@ -160,5 +160,5 @@
 
 <img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0D0B12,50:39294B,100:8F75B5&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0D0B12,50:39294B,100:8F75B5\&height=120\&section=footer)" width="100%"/>
 
-<!-- ═══════════════════════ † MEMENTO MORI † ═══════════════════════ -->
+═══════════════════════ † MEMENTO MORI † ═══════════════════════ 
 
