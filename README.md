@@ -1,166 +1,165 @@
-<!-- ═══════════════════════════════  ✠  THE CRYPT  ✠  ═══════════════════════════════ -->
+\<!-- ═══════════════════════ ☾ THE CRYPT ☽ ═══════════════════════ -->
 
-<p align="center">
-  <img src="https://i.pinimg.com/originals/6a/c4/b7/6ac4b7e111a4fddb55fc3b7ee8a4a111.gif" width="100%" alt="header"/>
-</p>
+\<p align="center">
+&#x20; \<img src="[https://i.pinimg.com/originals/6a/c4/b7/6ac4b7e111a4fddb55fc3b7ee8a4a111.gif](https://i.pinimg.com/originals/6a/c4/b7/6ac4b7e111a4fddb55fc3b7ee8a4a111.gif)" width="100%" alt="gothic animated header"/>
+\</p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=UnifrakturMaguntia&size=46&duration=1&pause=99999&color=8B0000&center=true&vCenter=true&repeat=false&width=800&height=80&lines=Welcome+to+the+Crypt" alt="Welcome to the Crypt"/>
-</p>
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Cinzel+Decorative&weight=700&size=38&duration=1&pause=99999&color=A78BC7&center=true&vCenter=true&repeat=false&width=800&height=75&lines=welcome+to+the+crypt](https://readme-typing-svg.demolab.com?font=Cinzel+Decorative\&weight=700\&size=38\&duration=1\&pause=99999\&color=A78BC7\&center=true\&vCenter=true\&repeat=false\&width=800\&height=75\&lines=welcome+to+the+crypt)" alt="welcome to the crypt"/>
+\</p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Cinzel+Decorative&weight=700&size=20&duration=3200&pause=900&color=B3B3B3&center=true&vCenter=true&width=700&lines=I+feed+on+data+after+midnight;Large+Language+Models+%E2%80%A0+Deep+Learning;Machine+Learning+%E2%80%A0+Data+Analysis;Mobile+Apps+risen+from+the+grave;Designs+drawn+in+candlelight" alt="Typing SVG"/>
-</p>
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&size=23&duration=3500&pause=1000&color=D2C4E0&center=true&vCenter=true&width=750&lines=an+eternal+student+of+the+digital+dark+arts;feeding+curiosity+with+data+and+algorithms;building+things+that+live+beyond+the+screen;where+logic+meets+imagination](https://readme-typing-svg.demolab.com?font=Cormorant+Garamond\&size=23\&duration=3500\&pause=1000\&color=D2C4E0\&center=true\&vCenter=true\&width=750\&lines=an+eternal+student+of+the+digital+dark+arts;feeding+curiosity+with+data+and+algorithms;building+things+that+live+beyond+the+screen;where+logic+meets+imagination)" alt="intro"/>
+\</p>
 
-<p align="center">
-  <i>„ The night is young, the dataset is large, and the loss is still falling. "</i>
-</p>
+\<p align="center">
+&#x20; \<i>“ code is my craft. curiosity is my curse. ”\</i>
+\</p>
 
-<p align="center">⊱ ──────── {.⋅ ✠ ⋅.} ──────── ⊰</p>
+\<p align="center">
+&#x20; ༺ ────────────── ❦ ────────────── ༻
+\</p>
 
-## 🦇 𝔚𝔥𝔬 𝔇𝔴𝔢𝔩𝔩𝔰 ℌ𝔢𝔯𝔢
+## ☾ about the creature
 
-```python
-class Vampire(Human):
-    def __init__(self):
-        self.name        = "Your Name"
-        self.realm       = "Your City, Türkiye"
-        self.awake_hours = "22:00 → 06:00"
-        self.crafts      = ["LLMs", "Deep Learning", "Machine Learning",
-                            "Data Analysis", "Mobile Apps", "Design"]
-        self.feeds_on    = ["coffee", "GPUs", "clean datasets"]
-        self.fears       = ["sunlight", "NaN values", "merge conflicts"]
+\<p align="center">
+&#x20; software engineering student, aspiring to understand the language of machines and the stories hidden within data.
+\</p>
 
-    def __repr__(self):
-        return "† an eternal student of the dark arts of data †"
-```
+\<p align="center">
+&#x20; fascinated by artificial intelligence, deep learning, large language models and data analysis. equally drawn to building mobile applications and creating visual experiences through design.
+\</p>
 
-<p align="center">⊱ ──────── {.⋅ ✠ ⋅.} ──────── ⊰</p>
+\<p align="center">
+&#x20; i enjoy exploring the space between analytical thinking and creative expression — turning complex ideas into something tangible.
+\</p>
 
-## 🥀 𝔗𝔥𝔢 𝔊𝔯𝔦𝔪𝔬𝔦𝔯𝔢 — 𝔐𝔶 𝔇𝔞𝔯𝔨 𝔄𝔯𝔱𝔰
+\<p align="center">
+&#x20; \<i>「 somewhere between logic and imagination 」\</i>
+\</p>
 
-<table align="center">
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🩸 Large Language Models</h3>
-      Fine-tuning, RAG pipelines, prompt engineering and LLM-powered agents — teaching ancient tongues to new machines.
-    </td>
-    <td width="50%" valign="top">
-      <h3>🕯️ Data Analysis</h3>
-      Exploratory analysis, statistics and visualisation — reading omens hidden in the rows and columns.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>⚰️ Deep Learning</h3>
-      CNNs, RNNs, Transformers and computer vision — neural networks that never sleep.
-    </td>
-    <td width="50%" valign="top">
-      <h3>🗝️ Machine Learning</h3>
-      Classical models, feature engineering and evaluation — prophecies from regression to random forests.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🦇 Mobile Development</h3>
-      Cross-platform and native apps that rise from the grave of an idea into your pocket.
-    </td>
-    <td width="50%" valign="top">
-      <h3>🌒 Design</h3>
-      UI/UX, branding and visual design — beauty with a touch of darkness.
-    </td>
-  </tr>
-</table>
+\<p align="center">
+&#x20; ༺ ────────────── ❦ ────────────── ༻
+\</p>
 
-<p align="center">⊱ ──────── {.⋅ ✠ ⋅.} ──────── ⊰</p>
+## ❦ the grimoire — my dark arts
 
-## ⚔️ 𝔗𝔥𝔢 𝔄𝔯𝔰𝔢𝔫𝔞𝔩
+\<table align="center">
+&#x20; \<tr>
+&#x20;   \<td width="50%" valign="top">
+&#x20;     \<h3>† large language models\</h3>
+&#x20;     fine-tuning, rag pipelines, prompt engineering and llm-powered applications — teaching ancient tongues to new machines.
+&#x20;   \</td>
+&#x20;   \<td width="50%" valign="top">
+&#x20;     \<h3>☾ data analysis\</h3>
+&#x20;     exploratory analysis, statistics and data visualization — uncovering the secrets hidden between rows and columns.
+&#x20;   \</td>
+&#x20; \</tr>
+&#x20; \<tr>
+&#x20;   \<td width="50%" valign="top">
+&#x20;     \<h3>♱ deep learning\</h3>
+&#x20;     neural networks, transformers and computer vision — algorithms that never sleep.
+&#x20;   \</td>
+&#x20;   \<td width="50%" valign="top">
+&#x20;     \<h3>⟡ machine learning\</h3>
+&#x20;     predictive modeling, feature engineering and model evaluation — finding patterns in the unknown.
+&#x20;   \</td>
+&#x20; \</tr>
+&#x20; \<tr>
+&#x20;   \<td width="50%" valign="top">
+&#x20;     \<h3>⌘ mobile development\</h3>
+&#x20;     cross-platform applications and intuitive user experiences — bringing ideas to life, one screen at a time.
+&#x20;   \</td>
+&#x20;   \<td width="50%" valign="top">
+&#x20;     \<h3>❧ design & creativity\</h3>
+&#x20;     ui/ux, visual design and digital illustration — a little beauty in a world of logic.
+&#x20;   \</td>
+&#x20; \</tr>
+\</table>
 
-<p align="center"><b>☩ 𝔗𝔥𝔢 𝔒𝔯𝔞𝔠𝔩𝔢𝔰 — AI / ML ☩</b></p>
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-0d0d0d?style=for-the-badge&logo=python&logoColor=8B0000"/>
-  <img src="https://img.shields.io/badge/PyTorch-0d0d0d?style=for-the-badge&logo=pytorch&logoColor=8B0000"/>
-  <img src="https://img.shields.io/badge/TensorFlow-0d0d0d?style=for-the-badge&logo=tensorflow&logoColor=8B0000"/>
-  <img src="https://img.shields.io/badge/scikit--learn-0d0d0d?style=for-the-badge&logo=scikitlearn&logoColor=8B0000"/>
-  <img src="https://img.shields.io/badge/Hugging%20Face-0d0d0d?style=for-the-badge&logo=huggingface&logoColor=8B0000"/>
-  <img src="https://img.shields.io/badge/LangChain-0d0d0d?style=for-the-badge&logo=langchain&logoColor=8B0000"/>
-  <img src="https://img.shields.io/badge/OpenCV-0d0d0d?style=for-the-badge&logo=opencv&logoColor=8B0000"/>
-</p>
+\<p align="center">
+&#x20; ༺ ────────────── ❦ ────────────── ༻
+\</p>
 
-<p align="center"><b>☩ 𝔗𝔥𝔢 𝔖𝔠𝔯𝔬𝔩𝔩𝔰 — Data ☩</b></p>
-<p align="center">
-  <img src="https://img.shields.io/badge/Pandas-0d0d0d?style=for-the-badge&logo=pandas&logoColor=8B0000"/>
-  <img src="https://img.shields.io/badge/NumPy-0d0d0d?style=for-the-badge&logo=numpy&logoColor=8B0000"/>
-  <img src="https://img.shields.io/badge/Jupyter-0d0d0d?style=for-the-badge&logo=jupyter&logoColor=8B0000"/>
-  <img src="https://img.shields.io/badge/SQL-0d0d0d?style=for-the-badge&logo=postgresql&logoColor=8B0000"/>
-  <img src="https://img.shields.io/badge/Power%20BI-0d0d0d?style=for-the-badge&logo=powerbi&logoColor=8B0000"/>
-</p>
+## ⛧ the arsenal
 
-<p align="center"><b>☩ 𝔗𝔥𝔢 𝔄𝔭𝔭𝔞𝔯𝔦𝔱𝔦𝔬𝔫𝔰 — Mobile ☩</b></p>
-<p align="center">
-  <img src="https://img.shields.io/badge/Flutter-0d0d0d?style=for-the-badge&logo=flutter&logoColor=8B0000"/>
-  <img src="https://img.shields.io/badge/Dart-0d0d0d?style=for-the-badge&logo=dart&logoColor=8B0000"/>
-  <img src="https://img.shields.io/badge/Kotlin-0d0d0d?style=for-the-badge&logo=kotlin&logoColor=8B0000"/>
-  <img src="https://img.shields.io/badge/Firebase-0d0d0d?style=for-the-badge&logo=firebase&logoColor=8B0000"/>
-</p>
+\<p align="center">\<b>† the oracles — artificial intelligence †\</b>\</p>
 
-<p align="center"><b>☩ 𝔗𝔥𝔢 𝔓𝔞𝔦𝔫𝔱𝔰 — Design ☩</b></p>
-<p align="center">
-  <img src="https://img.shields.io/badge/Figma-0d0d0d?style=for-the-badge&logo=figma&logoColor=8B0000"/>
-  <img src="https://img.shields.io/badge/Photoshop-0d0d0d?style=for-the-badge&logo=adobephotoshop&logoColor=8B0000"/>
-  <img src="https://img.shields.io/badge/Illustrator-0d0d0d?style=for-the-badge&logo=adobeillustrator&logoColor=8B0000"/>
-  <img src="https://img.shields.io/badge/Blender-0d0d0d?style=for-the-badge&logo=blender&logoColor=8B0000"/>
-</p>
+\<p align="center">
+&#x20; \<img src="[https://cdn.simpleicons.org/python/D2C4E0](https://cdn.simpleicons.org/python/D2C4E0)" height="28" alt="python"/>
+&#x20; \&nbsp;\&nbsp;
+&#x20; \<img src="[https://cdn.simpleicons.org/pytorch/D2C4E0](https://cdn.simpleicons.org/pytorch/D2C4E0)" height="28" alt="pytorch"/>
+&#x20; \&nbsp;\&nbsp;
+&#x20; \<img src="[https://cdn.simpleicons.org/tensorflow/D2C4E0](https://cdn.simpleicons.org/tensorflow/D2C4E0)" height="28" alt="tensorflow"/>
+&#x20; \&nbsp;\&nbsp;
+&#x20; \<img src="[https://cdn.simpleicons.org/scikitlearn/D2C4E0](https://cdn.simpleicons.org/scikitlearn/D2C4E0)" height="28" alt="scikit-learn"/>
+&#x20; \&nbsp;\&nbsp;
+&#x20; \<img src="[https://cdn.simpleicons.org/huggingface/D2C4E0](https://cdn.simpleicons.org/huggingface/D2C4E0)" height="28" alt="hugging face"/>
+&#x20; \&nbsp;\&nbsp;
+&#x20; \<img src="[https://cdn.simpleicons.org/langchain/D2C4E0](https://cdn.simpleicons.org/langchain/D2C4E0)" height="28" alt="langchain"/>
+&#x20; \&nbsp;\&nbsp;
+&#x20; \<img src="[https://cdn.simpleicons.org/opencv/D2C4E0](https://cdn.simpleicons.org/opencv/D2C4E0)" height="28" alt="opencv"/>
+\</p>
 
-<p align="center">⊱ ──────── {.⋅ ✠ ⋅.} ──────── ⊰</p>
+\<p align="center">\<b>☾ the scrolls — data & analytics ☾\</b>\</p>
 
-## 📜 ℭ𝔯𝔶𝔭𝔱 ℜ𝔢𝔠𝔬𝔯𝔡𝔰
+\<p align="center">
+&#x20; \<img src="[https://cdn.simpleicons.org/pandas/D2C4E0](https://cdn.simpleicons.org/pandas/D2C4E0)" height="28" alt="pandas"/>
+&#x20; \&nbsp;\&nbsp;
+&#x20; \<img src="[https://cdn.simpleicons.org/numpy/D2C4E0](https://cdn.simpleicons.org/numpy/D2C4E0)" height="28" alt="numpy"/>
+&#x20; \&nbsp;\&nbsp;
+&#x20; \<img src="[https://cdn.simpleicons.org/jupyter/D2C4E0](https://cdn.simpleicons.org/jupyter/D2C4E0)" height="28" alt="jupyter"/>
+&#x20; \&nbsp;\&nbsp;
+&#x20; \<img src="[https://cdn.simpleicons.org/postgresql/D2C4E0](https://cdn.simpleicons.org/postgresql/D2C4E0)" height="28" alt="postgresql"/>
+&#x20; \&nbsp;\&nbsp;
+&#x20; \<img src="[https://cdn.simpleicons.org/powerbi/D2C4E0](https://cdn.simpleicons.org/powerbi/D2C4E0)" height="28" alt="power bi"/>
+\</p>
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=frauvate&show_icons=true&hide_border=false&bg_color=0d0d0d&title_color=8B0000&text_color=b3b3b3&icon_color=8B0000&border_color=3a0000" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=frauvate&layout=compact&bg_color=0d0d0d&title_color=8B0000&text_color=b3b3b3&border_color=3a0000" />
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=frauvate&background=0D0D0D&border=3A0000&ring=8B0000&fire=8B0000&currStreakNum=B3B3B3&sideNums=B3B3B3&currStreakLabel=8B0000&sideLabels=8B0000&dates=6E6E6E" />
-</p>
+\<p align="center">\<b>⌘ the apparitions — mobile development ⌘\</b>\</p>
 
-<p align="center">⊱ ──────── {.⋅ ✠ ⋅.} ──────── ⊰</p>
+\<p align="center">
+&#x20; \<img src="[https://cdn.simpleicons.org/react/D2C4E0](https://cdn.simpleicons.org/react/D2C4E0)" height="28" alt="react native"/>
+&#x20; \&nbsp;\&nbsp;
+&#x20; \<img src="[https://cdn.simpleicons.org/typescript/D2C4E0](https://cdn.simpleicons.org/typescript/D2C4E0)" height="28" alt="typescript"/>
+&#x20; \&nbsp;\&nbsp;
+&#x20; \<img src="[https://cdn.simpleicons.org/javascript/D2C4E0](https://cdn.simpleicons.org/javascript/D2C4E0)" height="28" alt="javascript"/>
+&#x20; \&nbsp;\&nbsp;
+&#x20; \<img src="[https://cdn.simpleicons.org/firebase/D2C4E0](https://cdn.simpleicons.org/firebase/D2C4E0)" height="28" alt="firebase"/>
+&#x20; \&nbsp;\&nbsp;
+&#x20; \<img src="[https://cdn.simpleicons.org/git/D2C4E0](https://cdn.simpleicons.org/git/D2C4E0)" height="28" alt="git"/>
+&#x20; \&nbsp;\&nbsp;
+&#x20; \<img src="[https://cdn.simpleicons.org/github/D2C4E0](https://cdn.simpleicons.org/github/D2C4E0)" height="28" alt="github"/>
+\</p>
 
-## 🕸️ 𝔖𝔲𝔪𝔪𝔬𝔫 𝔐𝔢
+\<p align="center">\<b>❧ the paintings — design ❧\</b>\</p>
 
-<p align="center"><i>Draw the circle, light three candles, and click one of these…</i></p>
+\<p align="center">   \<img src="[https://cdn.simpleicons.org/figma/D2C4E0](https://cdn.simpleicons.org/figma/D2C4E0)" height="28" alt="figma"/>   \&nbsp;\&nbsp;   \<img src="[https://cdn.simpleicons.org/adobephotoshop/D2C4E0](https://cdn.simpleicons.org/adobephotoshop/D2C4E0)" height="28" alt="photoshop"/>   \&nbsp;\&nbsp;   \<img src="[https://cdn.simpleicons.org/adobeillustrator/D2C4E0](https://cdn.simpleicons.org/adobeillustrator/D2C4E0)" height="28" alt="illustrator"/>   \&nbsp;\&nbsp;   \<img src="[https://cdn.simpleicons.org/blender/D2C4E0](https://cdn.simpleicons.org/blender/D2C4E0)" height="28" alt="blender"/> \</p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/esma-yyildirim/">
-    <img src="https://img.shields.io/badge/LinkedIn-8B0000?style=for-the-badge&logo=linkedin&logoColor=0d0d0d" />
-  </a>
-  <a href="mailto:yildirimeesma@gmail.com">
-    <img src="https://img.shields.io/badge/Send%20a%20Raven-8B0000?style=for-the-badge&logo=gmail&logoColor=0d0d0d" />
-  </a>
-  <a href="https://www.instagram.com/frauvate/">
-    <img src="https://img.shields.io/badge/Instagram-8B0000?style=for-the-badge&logo=instagram&logoColor=0d0d0d" />
-  </a>
-</p>
+\<p align="center">   ༺ ────────────── ❦ ────────────── ༻ \</p>
 
-<p align="center">⊱ ──────── {.⋅ ✠ ⋅.} ──────── ⊰</p>
+## 𖤐 crypt records
 
-<div align="center">
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=frauvate&show_icons=true&hide_border=true&bg_color=0D0B12&title_color=A78BC7&text_color=D2C4E0&icon_color=8F75B5&ring_color=8F75B5](https://github-readme-stats.vercel.app/api?username=frauvate\&show_icons=true\&hide_border=true\&bg_color=0D0B12\&title_color=A78BC7\&text_color=D2C4E0\&icon_color=8F75B5\&ring_color=8F75B5)" height="165"/>   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=frauvate&layout=compact&hide_border=true&bg_color=0D0B12&title_color=A78BC7&text_color=D2C4E0](https://github-readme-stats.vercel.app/api/top-langs/?username=frauvate\&layout=compact\&hide_border=true\&bg_color=0D0B12\&title_color=A78BC7\&text_color=D2C4E0)" height="165"/> \</p>
 
-```
-      /\                                     /\
-     /  \___          .-""-.            ___/  \
-    /       `-.__    /  ‡‡  \    __.-'        \
-    \            `--( ◣  ◢ )--'               /
-     `-.___          \ \/ /          ___.-'
-           `---.___   `--'   ___.---'
-                   `--------'
-             † until the next full moon †
-```
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=frauvate&background=0D0B12&border=3A2949&ring=A78BC7&fire=8F75B5&currStreakNum=D2C4E0&sideNums=D2C4E0&currStreakLabel=A78BC7&sideLabels=A78BC7&dates=8B8196](https://streak-stats.demolab.com?user=frauvate\&background=0D0B12\&border=3A2949\&ring=A78BC7\&fire=8F75B5\&currStreakNum=D2C4E0\&sideNums=D2C4E0\&currStreakLabel=A78BC7\&sideLabels=A78BC7\&dates=8B8196)"/> \</p>
 
-</div>
+\<p align="center">   ༺ ────────────── ❦ ────────────── ༻ \</p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Pirata+One&size=22&duration=4000&pause=1500&color=8B0000&center=true&vCenter=true&width=600&lines=%E2%80%A0+Memento+Mori+%E2%80%A0;Thanks+for+visiting+the+crypt;Close+the+coffin+on+your+way+out" alt="footer"/>
-</p>
+## ☽ summon me
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,100:8B0000&height=120&section=footer" width="100%"/>
+\<p align="center">   \<i>draw the circle, light three candles, and send a raven.\</i> \</p>
+
+\<p align="center">   \<a href="[https://www.linkedin.com/in/esma-yyildirim/](https://www.linkedin.com/in/esma-yyildirim/)">     \<img src="[https://img.shields.io/badge/linkedin-6E568E?style=for-the-badge&logo=linkedin&logoColor=FFFFFF](https://img.shields.io/badge/linkedin-6E568E?style=for-the-badge\&logo=linkedin\&logoColor=FFFFFF)"/>   \</a>   \<a href="mailto\:yildirimeesma\@gmail.com">     \<img src="[https://img.shields.io/badge/send%20a%20raven-6E568E?style=for-the-badge&logo=gmail&logoColor=FFFFFF](https://img.shields.io/badge/send%20a%20raven-6E568E?style=for-the-badge\&logo=gmail\&logoColor=FFFFFF)"/>   \</a>   \<a href="[https://www.instagram.com/frauvate/](https://www.instagram.com/frauvate/)">     \<img src="[https://img.shields.io/badge/instagram-6E568E?style=for-the-badge&logo=instagram&logoColor=FFFFFF](https://img.shields.io/badge/instagram-6E568E?style=for-the-badge\&logo=instagram\&logoColor=FFFFFF)"/>   \</a> \</p>
+
+\<p align="center">   ༺ ────────────── ❦ ────────────── ༻ \</p>
+
+\<p align="center">   \<i>made of curiosity & a little darkness.\</i> \</p>
+
+\<p align="center">   𖤐 \&nbsp; memento mori \&nbsp; 𖤐 \</p>
+
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&size=24&duration=4000&pause=1500&color=A78BC7&center=true&vCenter=true&width=600&lines=until+the+next+full+moon;thanks+for+visiting+the+crypt;the+night+is+never+truly+over](https://readme-typing-svg.demolab.com?font=Cormorant+Garamond\&size=24\&duration=4000\&pause=1500\&color=A78BC7\&center=true\&vCenter=true\&width=600\&lines=until+the+next+full+moon;thanks+for+visiting+the+crypt;the+night+is+never+truly+over)" alt="farewell"/> \</p>
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0D0B12,50:39294B,100:8F75B5&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0D0B12,50:39294B,100:8F75B5\&height=120\&section=footer)" width="100%"/>
+
+\<!-- ═══════════════════════ † MEMENTO MORI † ═══════════════════════ -->
+
