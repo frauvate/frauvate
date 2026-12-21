@@ -25,14 +25,6 @@
   software engineering student, aspiring to understand the language of machines and the stories hidden within data.
 </p>
 
-<p align="center">
-  fascinated by artificial intelligence, deep learning, large language models and data analysis. equally drawn to building mobile applications and creating visual experiences through design.
-</p>
-
-<p align="center">
-  i enjoy exploring the space between analytical thinking and creative expression — turning complex ideas into something tangible.
-</p>
-
 <p align="center"><i>「 somewhere between logic and imagination 」</i></p>
 
 <p align="center">༺ ────────────── ❦ ────────────── ༻</p>
