@@ -7,14 +7,10 @@
 <h1 align="center">☾ welcome to the crypt ☽</h1>
 
 <p align="center">
-  <i>an eternal student of the digital dark arts</i><br/>
+  <i>an eternal student of the digital arts</i><br/>
   feeding curiosity with data and algorithms<br/>
   building things that live beyond the screen<br/>
   where logic meets imagination
-</p>
-
-<p align="center">
-  <i>“ code is my craft. curiosity is my curse. ”</i>
 </p>
 
 <p align="center">༺ ────────────── ❦ ────────────── ༻</p>
@@ -130,7 +126,7 @@
 <h3 align="center">𖤐 &nbsp; memento mori &nbsp; 𖤐</h3>
 
 <p align="center">
-  <i>until the next full moon · thanks for visiting the crypt · the night is never truly over</i>
+  <i>for the night is dark and full of terrors</i>
 </p>
 
 <p align="center">
