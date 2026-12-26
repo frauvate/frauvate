@@ -21,8 +21,6 @@
   software engineering student, aspiring to understand the language of machines and the stories hidden within data.
 </p>
 
-<p align="center"><i>「 somewhere between logic and imagination 」</i></p>
-
 <p align="center">༺ ────────────── ❦ ────────────── ༻</p>
 
 <h2 align="center">❦ the grimoire — my dark arts</h2>
