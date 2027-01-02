@@ -115,6 +115,7 @@
   <a href="mailto:yildirimeesma@gmail.com">「 email 」</a>
   &nbsp; ✦ &nbsp;
   <a href="https://www.instagram.com/frauvate/">「 instagram 」</a>
+  <a href="buymeacoffee.com/frauvate">「 support me 」 </a> 
 </p>
 
 <p align="center">༺ ────────────── ❦ ────────────── ༻</p>
