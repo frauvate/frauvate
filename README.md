@@ -92,10 +92,20 @@
 
 <h2 align="center">𖤐 crypt records</h2>
 
+
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=frauvate&show_icons=true&hide_border=true&bg_color=0D0B12&title_color=A78BC7&text_color=D2C4E0&icon_color=8F75B5&ring_color=8F75B5" height="165" alt="github stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=frauvate&layout=compact&hide_border=true&bg_color=0D0B12&title_color=A78BC7&text_color=D2C4E0" height="165" alt="top languages"/>
+  <img
+    src="https://github-stats-extended.vercel.app/api?username=frauvate&show_icons=true&hide_border=true&bg_color=0D0B12&title_color=A78BC7&text_color=D2C4E0&icon_color=8F75B5&ring_color=8F75B5"
+    height="165"
+    alt="GitHub Stats"
+  />
+  <img
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=frauvate&layout=compact&hide_border=true&bg_color=0D0B12&title_color=A78BC7&text_color=D2C4E0"
+    height="165"
+    alt="Top Languages"
+  />
 </p>
+
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=frauvate&background=0D0B12&border=3A2949&ring=A78BC7&fire=8F75B5&currStreakNum=D2C4E0&sideNums=D2C4E0&currStreakLabel=A78BC7&sideLabels=A78BC7&dates=8B8196" alt="github streak"/>
